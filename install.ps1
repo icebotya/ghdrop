@@ -61,4 +61,6 @@ Write-Host '  安装完成。两种用法：' -ForegroundColor Green
 Write-Host '    1) 把文件直接拖到桌面上的「推到 GitHub」图标'
 Write-Host '    2) 右键文件 -> 发送到 -> 推到 GitHub'
 Write-Host ''
-Read-Host '  按回车关闭'
+try {
+    if (-not [Console]::IsInputRedirected) { Read-Host '  按回车关闭' }
+} catch { }
