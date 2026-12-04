@@ -1,0 +1,47 @@
+{
+  "owner": "icebotya",
+  "inboxRepo": "inbox",
+  "inboxPath": "D:\\ghdrop\\inbox",
+  "logPath": "D:\\ghdrop\\logs",
+  "gitExe": "C:\\Program Files\\Git\\cmd\\git.exe",
+  "ghExe": "D:\\dev\\tools\\gh\\bin\\gh.exe",
+  "curlExe": "C:\\Windows\\system32\\curl.exe",
+  "userName": "icebotya",
+  "userEmail": "351983065+icebotya@users.noreply.github.com",
+  "thresholds": {
+    "gitMaxMB": 100,
+    "releaseMaxMB": 2048,
+    "pushMaxMB": 2048,
+    "warnRepoGB": 1,
+    "maxRepoGB": 5
+  },
+  "blockedNames": [
+    ".env",
+    ".env.*",
+    "id_rsa",
+    "id_dsa",
+    "id_ecdsa",
+    "id_ed25519",
+    "*.pem",
+    "*.key",
+    "*.pfx",
+    "*.p12",
+    "*.kdbx",
+    "*.ovpn",
+    "credentials",
+    "credentials.*",
+    ".npmrc",
+    ".netrc",
+    ".git-credentials",
+    "secrets.*"
+  ],
+  "secretPatterns": [
+    "ghp_[A-Za-z0-9]{30,}",
+    "gho_[A-Za-z0-9]{30,}",
+    "github_pat_[A-Za-z0-9_]{20,}",
+    "AKIA[0-9A-Z]{16}",
+    "sk-[A-Za-z0-9]{20,}",
+    "-----BEGIN .{0,20}PRIVATE KEY-----",
+    "xoxb-[0-9]{10,}"
+  ]
+}
